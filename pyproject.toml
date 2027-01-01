@@ -10,3 +10,7 @@ requires-python = ">=3.10"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.scripts] 
+netpulse = "netpulse.cli:main"
+pulse = "netpulse.cli:main"
